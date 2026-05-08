@@ -1,0 +1,85 @@
+
+body {
+   background-image: url('../images/campus-picture.jpg');
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-attachment: fixed;
+   background-position: center;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid skyblue;
+    border-radius: 20px;
+    padding: 40px;
+    width: 80%;
+    height: 500px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.back-btn {
+    text-decoration: none;
+    color:rgb(8, 22, 65); 
+    font-weight: bold;
+    font-size:large;
+    display: block;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.class-photo{
+    image-rendering: crisp-edges;
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid white;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    margin: 10px 0;
+    font-size: 1.8rem;
+}
+
+.school-name {
+    color: #00d2ff;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.info-section {
+    margin-top: 30px;
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+}
+
+.info-box h3 {
+    margin: 0 0 5px 0;
+    font-size: 1rem;
+    color: fuchsia;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}

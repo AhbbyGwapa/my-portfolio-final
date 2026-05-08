@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {background: url('../images/background.jpg') no-repeat center center fixed; 
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    color: whitesmoke
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+   background: rgba(243, 33, 148, 0.922);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(9, 144, 227, 0.966);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(244, 8, 28, 0.962);
+}
+
+.project-info h3 {
+    margin-bottom: 12px;
+    color: #007bff;
+}
+
+.tech-stack {
+    margin: 15px 0;
+}
+
+.tech-stack span {
+    background: #eef2f7;
+    color: #495057;
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    border-radius: 50px;
+    margin-right: 5px;
+    font-weight: 600;
+}
+
+.github-link {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #24292e;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.github-link:hover {
+    text-decoration: underline;
+}
+
+.navigation {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-back {
+    color: #00d2ff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.btn-back:hover{
+     text-shadow: 0 0 10px #00d2ff;
+    text-decoration: underline;
+}
+
+.btn-next {
+    background: #007bff;
+    color: white;
+}
+
+.btn-next:hover {
+    background: #0056b3;
+}
